@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="fr">
 <head>
+<script>if(location.hostname.endsWith("github.io")){location.replace("https://hurghada-facile.onrender.com/"+location.search+location.hash);}</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title data-i="meta_title"></title>
@@ -47,6 +48,7 @@
   </a>
   <nav class="nav" data-ia="nav_label" aria-label="Navigation principale">
    <a href="#excursions" data-i="nav_trips"></a>
+   <a href="#packs" data-i="nav_packs"></a><a href="#reservation" data-i="nav_early"></a>
    <a href="#fonctionnement" data-i="nav_how"></a>
    <a href="#pourquoi" data-i="nav_why"></a>
    <a href="#faq" data-i="nav_faq"></a>
@@ -122,6 +124,64 @@
  <p class="price-note"><span aria-hidden="true">✳</span><span><span data-i="price_note"></span> <span data-i="giftun_fee"></span></span></p>
 </section>
 
+<section id="packs" class="packs">
+ <div class="wrap section">
+ <div class="section-head">
+  <div>
+   <p class="eyebrow" data-i="packs_kicker"></p>
+   <h2 data-i="packs_title"></h2>
+  </div>
+  <div class="head-side"><p data-i="packs_intro"></p></div>
+ </div>
+ <div class="pack-grid">
+ %%PACKS%%
+ </div>
+ <p class="price-note"><span aria-hidden="true">✳</span><span><span data-i="packs_note"></span> <span data-i="price_note"></span> <span data-i="giftun_fee"></span></span></p>
+ </div>
+</section>
+
+<section id="reservation" class="section early wrap">
+ <div class="early-in">
+  <div class="early-copy">
+   <p class="eyebrow light" data-i="early_kicker"></p>
+   <h2 data-i="early_title"></h2>
+   <p class="early-intro" data-i="early_intro"></p>
+   <div class="early-perks">
+    <div><span class="early-num" aria-hidden="true">01</span><div><h3 data-i="early_perk1_t"></h3><p data-i="early_perk1_d"></p></div></div>
+    <div><span class="early-num" aria-hidden="true">02</span><div><h3 data-i="early_perk2_t"></h3><p data-i="early_perk2_d"></p></div></div>
+   </div>
+   <p class="early-pay"><span class="shield">%%SHIELD%%</span><span><span data-i="early_payment"></span></span></p>
+  </div>
+  <form id="prebook-form" class="prebook" novalidate aria-labelledby="prebook-title">
+   <h3 id="prebook-title" data-i="early_form_title"></h3>
+   <p class="form-hint" data-i="f_required"></p>
+   <noscript><p class="form-hint"><span data-i="f_nojs"></span> <a class="underline" href="#" data-wa="general" target="_blank" rel="noopener noreferrer">WhatsApp</a></p></noscript>
+   <div class="form-grid">
+    <div class="field"><label for="pb-arrival" data-i="f_arrival"></label><input id="pb-arrival" name="arrival" type="date" required></div>
+    <div class="field"><label for="pb-departure" data-i="f_departure"></label><input id="pb-departure" name="departure" type="date" required></div>
+    <div class="field"><label for="pb-adults" data-i="f_adults"></label><input id="pb-adults" name="adults" type="number" inputmode="numeric" min="1" max="20" step="1" value="2" required></div>
+    <div class="field"><label for="pb-children" data-i="f_children"></label><select id="pb-children" name="children" required><option>0</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select></div>
+    <fieldset id="pb-ages-wrap" class="field-full child-ages" hidden><legend data-i="f_ages"></legend><div id="pb-ages" class="ages-grid"></div></fieldset>
+    <div class="field field-full"><label for="pb-hotel" data-i="f_hotel"></label><input id="pb-hotel" name="hotel" type="text" maxlength="120" autocomplete="off" required aria-describedby="pb-hotel-help" data-ip="f_hotel_ph" placeholder=""><small id="pb-hotel-help" data-i="f_hotel_help"></small></div>
+    <fieldset class="field-full interests" id="pb-interests">
+     <legend data-i="f_interest"></legend>
+     <p class="choice-group" data-i="nav_packs"></p>
+     <div class="choices">%%PACK_CHOICES%%</div>
+     <p class="choice-group" data-i="nav_trips"></p>
+     <div class="choices">%%TRIP_CHOICES%%</div>
+     <div class="choices advice-choice">%%HELP_CHOICE%%</div>
+    </fieldset>
+    <div class="field field-full"><label for="pb-language" data-i="f_language"></label><select id="pb-language" name="language" required><option value="fr">Français</option><option value="nl">Nederlands</option><option value="en">English</option></select></div>
+   </div>
+   <p id="pb-error" class="form-error" role="alert" hidden></p>
+   <p class="form-pay" data-i="early_payment"></p>
+   <button class="btn dark form-submit" type="submit">%%WA%%<span data-i="f_submit"></span><span class="arrow">↗</span></button>
+   <a id="pb-fallback" class="pb-fallback" href="#" target="_blank" rel="noopener noreferrer" hidden><span data-i="f_fallback"></span> ↗</a>
+   <p class="form-privacy" data-i="f_privacy"></p>
+  </form>
+ </div>
+</section>
+
 <section id="fonctionnement" class="how">
  <div class="wrap section">
   <div class="how-head">
@@ -195,7 +255,8 @@
     <p data-i="footer_text"></p>
     <p data-i="footer_loc"></p>
    </div>
-   <div><h3 data-i="footer_nav"></h3><a href="#excursions" data-i="nav_trips"></a><a href="#fonctionnement" data-i="nav_how"></a><a href="#pourquoi" data-i="nav_why"></a><a href="#faq" data-i="nav_faq"></a></div>
+   <div><h3 data-i="footer_nav"></h3><a href="#excursions" data-i="nav_trips"></a>
+   <a href="#packs" data-i="nav_packs"></a><a href="#reservation" data-i="nav_early"></a><a href="#fonctionnement" data-i="nav_how"></a><a href="#pourquoi" data-i="nav_why"></a><a href="#faq" data-i="nav_faq"></a></div>
    <div><h3 data-i="footer_contact"></h3><a href="#" data-wa="general" target="_blank" rel="noopener noreferrer">WhatsApp</a><a href="#" data-wa="general" target="_blank" rel="noopener noreferrer">{{phoneDisplay}}</a><span>Français · Nederlands · English</span></div>
   </div>
   <div class="footer-bottom">

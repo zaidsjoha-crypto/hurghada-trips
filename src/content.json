@@ -321,9 +321,9 @@
       "At Giftun, the marine reserve fee (around €5 per person, in cash) is usually not included."
     ],
     "how_kicker": [
-      "02 — C’est tout simple",
-      "02 — Zo eenvoudig is het",
-      "02 — It’s that simple"
+      "04 — C’est tout simple",
+      "04 — Zo eenvoudig is het",
+      "04 — It’s that simple"
     ],
     "how_title": [
       "Trois étapes.<br><em>Et place à l’évasion.</em>",
@@ -366,9 +366,9 @@
       "Trips are organised and operated by licensed local agencies in Hurghada. {{brand}} is a coordination service that connects travellers with these agencies; it is not a travel agency. No payments are taken on this website."
     ],
     "why_kicker": [
-      "03 — Pourquoi choisir {{brand}}",
-      "03 — Waarom {{brand}}",
-      "03 — Why choose {{brand}}"
+      "05 — Pourquoi choisir {{brand}}",
+      "05 — Waarom {{brand}}",
+      "05 — Why choose {{brand}}"
     ],
     "why_title": [
       "Voyagez l’esprit<br><em>léger.</em>",
@@ -554,6 +554,311 @@
       "Retour en haut",
       "Terug naar boven",
       "Back to top"
+    ],
+    "nav_packs": [
+      "Packs",
+      "Pakketten",
+      "Packages"
+    ],
+    "nav_early": [
+      "Réserver tôt",
+      "Vroeg boeken",
+      "Early booking"
+    ],
+    "packs_kicker": [
+      "02 — Les packs",
+      "02 — De pakketten",
+      "02 — Packages"
+    ],
+    "packs_title": [
+      "Plusieurs journées.<br><em>Un tarif avantageux.</em>",
+      "Meerdere dagen.<br><em>Eén voordelig pakket.</em>",
+      "More days out.<br><em>One great combination.</em>"
+    ],
+    "packs_intro": [
+      "Combinez trois excursions d’une journée à un tarif plus avantageux. Nous répartissons les dates avec vous pendant votre séjour.",
+      "Combineer drie dagexcursies tegen een voordeligere prijs. Samen plannen we de dagen tijdens je verblijf.",
+      "Combine three day excursions at a better rate. We’ll plan the dates with you during your stay."
+    ],
+    "pack_count": [
+      "3 excursions d’une journée",
+      "3 dagexcursies",
+      "3 day excursions"
+    ],
+    "pack_disco_t": [
+      "Pack Découverte",
+      "Ontdekkingspakket",
+      "Discovery Package"
+    ],
+    "pack_disco_d": [
+      "La mer, le désert et l’Égypte ancienne : trois journées pour découvrir toute la diversité du pays.",
+      "De zee, de woestijn en het oude Egypte: drie dagen om het land in al zijn verscheidenheid te ontdekken.",
+      "Sea, desert and ancient Egypt: three days to discover the country’s many sides."
+    ],
+    "pack_family_t": [
+      "Pack Famille",
+      "Gezinspakket",
+      "Family Package"
+    ],
+    "pack_family_d": [
+      "Plages, baignade et monde sous-marin : des journées faciles à partager avec les enfants.",
+      "Stranden, zwemmen en de onderwaterwereld: ontspannen dagen om samen met kinderen te beleven.",
+      "Beaches, swimming and underwater life: easygoing days to enjoy together with children."
+    ],
+    "pack_family_note": [
+      "Tarif enfant calculé selon l’âge de chaque enfant et confirmé sur WhatsApp.",
+      "De kinderprijs hangt af van de leeftijd van elk kind en wordt bevestigd via WhatsApp.",
+      "Child prices depend on each child’s age and are confirmed on WhatsApp."
+    ],
+    "pack_adventure_t": [
+      "Pack Aventure",
+      "Avonturenpakket",
+      "Adventure Package"
+    ],
+    "pack_adventure_d": [
+      "Des dunes dorées aux profondeurs de la mer Rouge, pour celles et ceux qui aiment l’action.",
+      "Van gouden duinen tot onder het oppervlak van de Rode Zee, voor wie houdt van avontuur.",
+      "From golden dunes to beneath the Red Sea, for travellers who love action."
+    ],
+    "pack_adventure_note": [
+      "Limites d’âge et conditions de santé pour le quad et la plongée à vérifier lors de la réservation.",
+      "Vraag bij het boeken naar de leeftijdsgrenzen en gezondheidsvoorwaarden voor quadrijden en duiken.",
+      "Check age limits and health requirements for quad biking and diving when booking."
+    ],
+    "pack_redsea_t": [
+      "Pack Mer Rouge",
+      "Rode Zeepakket",
+      "Red Sea Package"
+    ],
+    "pack_redsea_d": [
+      "Trois journées sur l’eau entre lagons turquoise, îles de sable blanc et dauphins sauvages.",
+      "Drie dagen op het water tussen turquoise lagunes, witte strandeilanden en wilde dolfijnen.",
+      "Three days on the water among turquoise lagoons, white-sand islands and wild dolphins."
+    ],
+    "pack_redsea_note": [
+      "L’observation des dauphins est naturelle et n’est pas garantie.",
+      "Dolfijnen zijn wilde dieren; waarnemingen zijn niet gegarandeerd.",
+      "Dolphins are wild animals, so sightings are not guaranteed."
+    ],
+    "pack_separate": [
+      "Séparément :",
+      "Apart:",
+      "Separately:"
+    ],
+    "pack_indicative": [
+      "Prix indicatif, confirmé sur WhatsApp.",
+      "Indicatieve prijs, bevestigd via WhatsApp.",
+      "Indicative price, confirmed on WhatsApp."
+    ],
+    "pack_book": [
+      "Demander ce pack",
+      "Vraag dit pakket aan",
+      "Request this package"
+    ],
+    "pack_plan": [
+      "Ajouter à ma pré-réservation",
+      "Toevoegen aan mijn voorafboeking",
+      "Add to my pre-booking"
+    ],
+    "packs_note": [
+      "Ces packs comprennent uniquement des excursions d’une journée. Hôtel, vols et transferts aéroport non inclus.",
+      "Deze pakketten omvatten uitsluitend dagexcursies. Hotel, vluchten en luchthaventransfers zijn niet inbegrepen.",
+      "These packages include day excursions only. Hotel, flights and airport transfers are not included."
+    ],
+    "msg_pack": [
+      "Bonjour {{brand}}, je souhaite réserver le « {pack} » à Hurghada ({trips}). Le prix indicatif est à partir de {price} par adulte. Pourriez-vous m’indiquer les disponibilités et le prix final ?",
+      "Hallo {{brand}}, ik wil graag het ‘{pack}’ boeken in Hurghada ({trips}). De indicatieve prijs is vanaf {price} per volwassene. Kunt u mij de beschikbaarheid en de definitieve prijs laten weten?",
+      "Hello {{brand}}, I would like to book the “{pack}” in Hurghada ({trips}). The indicative price is from {price} per adult. Could you tell me about availability and the final price?"
+    ],
+    "early_kicker": [
+      "03 — Saison 2027",
+      "03 — Seizoen 2027",
+      "03 — 2027 season"
+    ],
+    "early_title": [
+      "Réservez tôt.<br><em>Voyagez serein.</em>",
+      "Boek vooraf.<br><em>Vertrek met een gerust hart.</em>",
+      "Book early.<br><em>Travel with peace of mind.</em>"
+    ],
+    "early_intro": [
+      "Préparez dès maintenant vos excursions à Hurghada pour 2027. Envoyez-nous les dates de votre séjour et les activités qui vous tentent.",
+      "Bereid nu al je excursies in Hurghada voor 2027 voor. Stuur ons de datums van je verblijf en de activiteiten die je leuk lijken.",
+      "Plan your 2027 Hurghada excursions now. Send us your travel dates and the activities you’re interested in."
+    ],
+    "early_perk1_t": [
+      "Priorité sur les places",
+      "Voorrang op beschikbare plaatsen",
+      "Priority for available places"
+    ],
+    "early_perk1_d": [
+      "Votre demande anticipée est transmise en priorité à l’agence locale, sous réserve de disponibilité.",
+      "Je aanvraag vooraf geven we met voorrang door aan het lokale reisbureau, afhankelijk van de beschikbaarheid.",
+      "We pass your advance request to the local agency as a priority, subject to availability."
+    ],
+    "early_perk2_t": [
+      "Prix confirmé par écrit",
+      "Prijs schriftelijk bevestigd",
+      "Price confirmed in writing"
+    ],
+    "early_perk2_d": [
+      "Une fois votre réservation confirmée, le prix convenu est garanti par écrit sur WhatsApp.",
+      "Zodra je boeking is bevestigd, krijg je de overeengekomen prijs schriftelijk gegarandeerd via WhatsApp.",
+      "Once your booking is confirmed, the agreed price is guaranteed in writing on WhatsApp."
+    ],
+    "early_perk3_t": [
+      "Aucun paiement à l’avance",
+      "Geen vooruitbetaling",
+      "No payment in advance"
+    ],
+    "early_payment": [
+      "Aucun paiement à l’avance. Vous payez sur place directement à l’agence locale agréée.",
+      "Geen vooruitbetaling. Je betaalt ter plaatse rechtstreeks aan het erkende lokale reisbureau.",
+      "No payment in advance. You pay on site directly to the licensed local agency."
+    ],
+    "early_form_title": [
+      "Votre pré-réservation",
+      "Je voorafboeking",
+      "Your pre-booking"
+    ],
+    "f_arrival": [
+      "Date d’arrivée",
+      "Aankomstdatum",
+      "Arrival date"
+    ],
+    "f_departure": [
+      "Date de départ",
+      "Vertrekdatum",
+      "Departure date"
+    ],
+    "f_adults": [
+      "Adultes",
+      "Volwassenen",
+      "Adults"
+    ],
+    "f_children": [
+      "Enfants",
+      "Kinderen",
+      "Children"
+    ],
+    "f_ages": [
+      "Âge de chaque enfant",
+      "Leeftijd van elk kind",
+      "Age of each child"
+    ],
+    "f_child": [
+      "Enfant",
+      "Kind",
+      "Child"
+    ],
+    "f_age_choose": [
+      "Âge",
+      "Leeftijd",
+      "Age"
+    ],
+    "f_baby": [
+      "Moins d’un an",
+      "Jonger dan 1 jaar",
+      "Under 1 year"
+    ],
+    "f_years": [
+      "ans",
+      "jaar",
+      "years"
+    ],
+    "f_year": [
+      "an",
+      "jaar",
+      "year"
+    ],
+    "f_hotel": [
+      "Hôtel ou quartier",
+      "Hotel of buurt",
+      "Hotel or area"
+    ],
+    "f_hotel_ph": [
+      "Nom de l’hôtel, ou par ex. Marina, Sahl Hasheesh",
+      "Naam van het hotel, of bijv. Marina, Sahl Hasheesh",
+      "Hotel name, or e.g. Marina, Sahl Hasheesh"
+    ],
+    "f_hotel_help": [
+      "Si vous ne connaissez pas encore votre hôtel, indiquez le quartier.",
+      "Weet je nog niet welk hotel het wordt? Vul dan de buurt in.",
+      "If you don’t know your hotel yet, enter the area."
+    ],
+    "f_interest": [
+      "Packs ou excursions souhaités",
+      "Gewenste pakketten of excursies",
+      "Packages or excursions of interest"
+    ],
+    "f_help_me": [
+      "J’aimerais être conseillé(e)",
+      "Ik wil graag advies",
+      "I’d like some advice"
+    ],
+    "f_language": [
+      "Langue de contact",
+      "Contacttaal",
+      "Contact language"
+    ],
+    "f_submit": [
+      "Continuer sur WhatsApp",
+      "Verder via WhatsApp",
+      "Continue on WhatsApp"
+    ],
+    "f_required": [
+      "Tous les champs sont obligatoires.",
+      "Alle velden zijn verplicht.",
+      "All fields are required."
+    ],
+    "f_privacy": [
+      "WhatsApp s’ouvrira avec votre message prérempli. Vous pourrez le relire avant de l’envoyer. Ce site n’enregistre aucune donnée.",
+      "WhatsApp opent met je vooraf ingevulde bericht. Je kunt het nalezen voordat je het verstuurt. Deze website slaat geen gegevens op.",
+      "WhatsApp will open with your message already filled in. You can review it before sending. This website stores no data."
+    ],
+    "f_fallback": [
+      "Ouvrir le message WhatsApp",
+      "WhatsApp-bericht openen",
+      "Open WhatsApp message"
+    ],
+    "f_err_dates": [
+      "La date de départ doit être le même jour que l’arrivée ou après.",
+      "De vertrekdatum moet op of na de aankomstdatum liggen.",
+      "The departure date must be on or after the arrival date."
+    ],
+    "f_err_past": [
+      "La date d’arrivée ne peut pas être dans le passé.",
+      "De aankomstdatum kan niet in het verleden liggen.",
+      "The arrival date cannot be in the past."
+    ],
+    "f_err_choice": [
+      "Choisissez au moins un pack ou une excursion, ou demandez un conseil.",
+      "Kies minstens één pakket of excursie, of vraag om advies.",
+      "Choose at least one package or excursion, or ask for advice."
+    ],
+    "f_err_hotel": [
+      "Indiquez votre hôtel ou votre quartier.",
+      "Vul je hotel of buurt in.",
+      "Enter your hotel or area."
+    ],
+    "f_nojs": [
+      "Activez JavaScript pour utiliser ce formulaire, ou",
+      "Schakel JavaScript in om dit formulier te gebruiken, of",
+      "Enable JavaScript to use this form, or"
+    ],
+    "m_intro": [
+      "Bonjour {{brand}}, je souhaite faire une demande de pré-réservation pour mes excursions à Hurghada.",
+      "Hallo {{brand}}, ik wil graag een voorafboeking aanvragen voor mijn excursies in Hurghada.",
+      "Hello {{brand}}, I would like to request a pre-booking for my excursions in Hurghada."
+    ],
+    "m_none": [
+      "aucun",
+      "geen",
+      "none"
+    ],
+    "m_outro": [
+      "Pourriez-vous me confirmer les disponibilités et le prix final ?",
+      "Kunt u mij de beschikbaarheid en de definitieve prijs bevestigen?",
+      "Could you confirm availability and the final price?"
     ]
   },
   "trips": [
@@ -599,5 +904,47 @@
       "land",
       "cat_culture"
     ]
+  ],
+  "packs": [
+    {
+      "key": "pack_disco",
+      "image": "quad",
+      "trips": [
+        "giftun",
+        "quad",
+        "luxor"
+      ],
+      "note": null
+    },
+    {
+      "key": "pack_family",
+      "image": "paradise",
+      "trips": [
+        "paradise",
+        "giftun",
+        "snorkel"
+      ],
+      "note": "pack_family_note"
+    },
+    {
+      "key": "pack_adventure",
+      "image": "diving",
+      "trips": [
+        "quad",
+        "diving",
+        "snorkel"
+      ],
+      "note": "pack_adventure_note"
+    },
+    {
+      "key": "pack_redsea",
+      "image": "giftun",
+      "trips": [
+        "giftun",
+        "dolphin",
+        "paradise"
+      ],
+      "note": "pack_redsea_note"
+    }
   ]
 }
