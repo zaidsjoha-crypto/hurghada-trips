@@ -153,10 +153,13 @@ payload={"config":cfg,"text":tr,"html":th,"packs":pack_data}
 
 fav='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="16" fill="#073744"/><g transform="translate(8 8)" color="#f5eedf">'+LOGO.replace('aria-hidden="true"','width="48" height="48"')+'</g></svg>'
 (root/"assets/favicon.svg").write_text(fav,encoding="utf-8")
-(root/"sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>{escape(cfg["url"])}</loc><lastmod>2027-01-01</lastmod></url></urlset>\n',encoding="utf-8")
+(root/"sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(f'<url><loc>{escape(cfg["url"])}{c}</loc><lastmod>2027-01-01</lastmod></url>' for c in ("", "fr/", "be/", "nl/")) + "</urlset>\n", encoding="utf-8")
 import hashlib
 for asset in ("assets/style.css", "assets/app.js"):
     version = hashlib.sha256((root/asset).read_bytes()).hexdigest()[:10]
     html = html.replace('"' + asset + '"', '"' + asset + "?v=" + version + '"')
 (root/"index.html").write_text(html,encoding="utf-8")
 print("Built",root/"index.html")
+
+import runpy
+runpy.run_path(str(root / "src/build_countries.py"), run_name="__main__")  # country landing pages + robots.txt
