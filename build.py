@@ -163,3 +163,6 @@ print("Built",root/"index.html")
 
 import runpy
 runpy.run_path(str(root / "src/build_countries.py"), run_name="__main__")  # country landing pages + robots.txt
+
+import runpy as _runpy
+_runpy.run_path(str(root / "src/build_seo.py"), run_name="__main__")  # focused guides + complete SEO metadata

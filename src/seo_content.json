@@ -1,0 +1,338 @@
+[
+  {
+    "slug": "excursion-hurghada-prix",
+    "lang": "fr",
+    "image": "hero",
+    "label": "Prix des excursions à Hurghada",
+    "title": "Excursion Hurghada prix : tarifs et packs | {{brand}}",
+    "desc": "Combien coûte une excursion à Hurghada ? Comparez les prix indicatifs des sorties en mer, du safari en quad, de Louxor et des packs. Réservation WhatsApp sans paiement à l’avance.",
+    "h1": "Excursions à Hurghada : prix et conseils pour préparer votre budget",
+    "lead": "Combien prévoir pour vos sorties à Hurghada ? Voici les prix indicatifs de nos excursions et de nos packs, et les questions à poser pour comparer deux offres avant de réserver.",
+    "table": "all",
+    "sections": [
+      [
+        "Choisir entre une excursion et un pack",
+        [
+          "Une seule excursion suffit si vous souhaitez surtout profiter de votre hôtel. Si vous prévoyez plusieurs journées dehors, chaque pack combine trois excursions d’une journée, environ 10 % moins cher que séparément. Le Pack Découverte associe Giftun & Orange Bay, le safari en quad et Louxor. Les autres packs privilégient les journées en famille, les activités sportives ou la mer Rouge.",
+          "Nous répartissons les dates avec vous pendant votre séjour. Les packs comprennent uniquement des excursions : votre vol, votre hôtel et les transferts aéroport restent séparés."
+        ]
+      ],
+      [
+        "Prévoir les frais supplémentaires",
+        [
+          "Les prix sont indicatifs, exprimés par adulte en euros. Ils varient selon la saison et le nombre de participants. Le détail des prestations incluses et des éventuels frais supplémentaires vous est communiqué avant confirmation.",
+          "À Giftun, les droits d’accès à la réserve (environ 5 € par personne, en espèces) ne sont généralement pas inclus. Si vous voyagez avec des enfants, envoyez-nous leur âge : les limites d’âge et les tarifs enfants varient selon l’activité, notamment pour la plongée et le quad."
+        ]
+      ],
+      [
+        "Comparer deux offres facilement",
+        [
+          "Avant de choisir, demandez si la prise en charge concerne bien votre hôtel, quel est le prix total pour votre groupe et quelles dépenses restent à régler séparément. Vous pourrez ainsi comparer notre offre avec les excursions proposées par votre hôtel sur les mêmes bases."
+        ]
+      ]
+    ],
+    "faq": [
+      [
+        "Faut-il payer à l’avance ?",
+        "Non. Vous payez sur place directement à l’agence locale. Nous confirmons le prix final sur WhatsApp avant votre excursion. Ce site ne propose aucun paiement en ligne."
+      ],
+      [
+        "Peut-on annuler une excursion ?",
+        "Oui, l’annulation est gratuite jusqu’à 24 h avant l’excursion via WhatsApp."
+      ]
+    ]
+  },
+  {
+    "slug": "giftun-ile-paradise-hurghada",
+    "lang": "fr",
+    "image": "giftun",
+    "trip": "giftun",
+    "label": "Giftun, Orange Bay et île Paradise",
+    "title": "Giftun, Orange Bay et île Paradise à Hurghada | {{brand}}",
+    "desc": "Giftun & Orange Bay ou Paradise Island depuis Hurghada : comparez les deux excursions, préparez votre sac et consultez les prix indicatifs. Réservez sur WhatsApp.",
+    "h1": "Giftun, Orange Bay et île Paradise : quelle excursion choisir à Hurghada ?",
+    "lead": "Une journée sur les îles de la mer Rouge se partage entre baignade, paysages turquoise et repos. Voici les différences entre nos deux sorties pour choisir celle qui vous correspond.",
+    "table": [
+      "giftun",
+      "paradise"
+    ],
+    "packs": [
+      "pack_family",
+      "pack_redsea"
+    ],
+    "sections": [
+      [
+        "Giftun & Orange Bay",
+        [
+          "L’excursion Giftun & Orange Bay vous emmène vers les eaux cristallines des îles Giftun et le décor ensoleillé d’Orange Bay. C’est une journée entre baignade et détente, à choisir si vous voulez découvrir les eaux de la réserve de Giftun. Les droits d’accès à la réserve (environ 5 € par personne, en espèces) ne sont généralement pas inclus : prévoyez cette somme dans votre budget."
+        ]
+      ],
+      [
+        "Paradise Island",
+        [
+          "Paradise Island mise sur le sable blanc et l’eau turquoise. Cette excursion convient à celles et ceux qui recherchent avant tout une journée de plage tranquille, loin du rythme de la ville. Les deux sorties sont proposées séparément ; demandez-nous le programme exact de chacune avant de confirmer."
+        ]
+      ],
+      [
+        "Préparer votre journée sur l’île",
+        [
+          "Emportez un maillot de bain, une serviette, un chapeau, des lunettes de soleil et de la crème solaire. Une protection étanche est utile pour votre téléphone pendant la traversée. Si vous souhaitez faire du snorkeling, demandez si le matériel est inclus dans l’excursion choisie.",
+          "En famille, envoyez-nous l’âge de vos enfants sur WhatsApp. Alternez les baignades et les pauses à l’ombre, et évitez de toucher les coraux ou de marcher dessus."
+        ]
+      ]
+    ],
+    "faq": [
+      [
+        "Peut-on combiner Giftun et Paradise Island ?",
+        "Oui, sur des journées différentes. Le Pack Famille et le Pack Mer Rouge réunissent tous les deux ces excursions avec une troisième sortie en mer."
+      ],
+      [
+        "Les droits d’accès à Giftun sont-ils inclus ?",
+        "À Giftun, les droits d’accès à la réserve (environ 5 € par personne, en espèces) ne sont généralement pas inclus. Nous précisons les frais supplémentaires sur WhatsApp avant confirmation."
+      ]
+    ]
+  },
+  {
+    "slug": "safari-quad-desert-hurghada",
+    "lang": "fr",
+    "image": "quad",
+    "trip": "quad",
+    "label": "Safari en quad dans le désert",
+    "title": "Safari quad dans le désert à Hurghada : prix et conseils | {{brand}}",
+    "desc": "Safari en quad dans le désert de Hurghada : prix indicatif, tenue conseillée, conditions pour les enfants et packs. Demandez les disponibilités sur WhatsApp.",
+    "h1": "Safari en quad dans le désert de Hurghada",
+    "lead": "Quittez la côte pour les grands espaces. Prenez le guidon et explorez les paysages dorés du désert égyptien pendant une excursion en dehors de la ville.",
+    "table": [
+      "quad"
+    ],
+    "packs": [
+      "pack_disco",
+      "pack_adventure"
+    ],
+    "sections": [
+      [
+        "À qui s’adresse cette excursion ?",
+        [
+          "Le safari en quad permet de découvrir un autre visage de Hurghada, entre deux journées de plage. Il s’adresse aux voyageurs qui aiment les activités de plein air. Si vous n’avez jamais conduit de quad, signalez-le lors de votre demande : nous vous indiquerons les conditions prévues pour l’excursion.",
+          "Les limites d’âge et les tarifs enfants varient selon l’activité. Communiquez-nous l’âge de vos enfants ainsi que toute condition de santé à prendre en compte, afin de vérifier que la sortie convient à chacun."
+        ]
+      ],
+      [
+        "Comment s’habiller et que faut-il emporter ?",
+        [
+          "Privilégiez des vêtements confortables qui couvrent les bras et les jambes, ainsi que des chaussures fermées. Le désert peut être poussiéreux : des lunettes et un foulard protègent les yeux et le visage. Ajoutez de la crème solaire et de l’eau à votre sac.",
+          "Demandez avant de confirmer quels équipements de protection sont fournis. Sur place, écoutez les consignes du guide, gardez une distance avec les autres quads et suivez le parcours indiqué. Rangez votre téléphone pendant la conduite et prenez vos photos lors des arrêts."
+        ]
+      ],
+      [
+        "Choisir la date et le programme",
+        [
+          "Le programme et les horaires peuvent varier. Si vous souhaitez partir à un moment précis de la journée, mentionnez-le sur WhatsApp et demandez la durée réelle de conduite. Lors de la confirmation, nous vous communiquons l’heure et le point de rendez-vous à votre hôtel."
+        ]
+      ]
+    ],
+    "faq": [
+      [
+        "Peut-on associer le quad et Louxor ?",
+        "Oui. Le Pack Découverte comprend Giftun & Orange Bay, le safari en quad et Louxor, sur trois journées distinctes."
+      ],
+      [
+        "Quand le safari est-il réservé ?",
+        "Votre message WhatsApp est une demande de réservation. L’excursion est réservée dès que nous vous confirmons les disponibilités, le prix et les détails de prise en charge."
+      ]
+    ]
+  },
+  {
+    "slug": "dolphin-house-hurghada",
+    "lang": "fr",
+    "image": "dolphin",
+    "trip": "dolphin",
+    "label": "Dolphin House et Shaab El Erg",
+    "title": "Dolphin House Hurghada : excursion à Shaab El Erg | {{brand}}",
+    "desc": "Excursion Dolphin House à Hurghada, vers Shaab El Erg : prix indicatif, observation des dauphins sauvages et conseils pour préparer votre journée en mer Rouge.",
+    "h1": "Dolphin House à Hurghada : une journée en mer à Shaab El Erg",
+    "lead": "Naviguez vers Shaab El Erg, connu pour la présence de dauphins sauvages, et profitez de la beauté de la mer Rouge au cours d’une journée en bateau.",
+    "table": [
+      "dolphin"
+    ],
+    "packs": [
+      "pack_redsea"
+    ],
+    "sections": [
+      [
+        "Observer des dauphins dans leur milieu naturel",
+        [
+          "Dolphin House est le nom donné à cette zone de la mer Rouge où il est possible d’apercevoir des dauphins. L’observation des dauphins est naturelle et n’est pas garantie. La sortie reste une occasion de profiter de la mer et des paysages, même si les dauphins ne se montrent pas le jour de votre excursion.",
+          "Si vous les observez, laissez-leur de l’espace et suivez les indications de l’équipage. Ne cherchez pas à les toucher, à les nourrir ou à les poursuivre : garder une attitude calme permet de respecter ces animaux sauvages."
+        ]
+      ],
+      [
+        "Pour qui choisir Dolphin House ?",
+        [
+          "Cette excursion peut intéresser les couples, les groupes d’amis et les familles curieux de la faune marine. Expliquez aux enfants avant le départ que les dauphins vivent librement et qu’une rencontre dépend du hasard. Envoyez-nous leur âge pour connaître les conditions et les tarifs applicables.",
+          "Si vous préférez consacrer votre journée à la plage, regardez plutôt Paradise Island. Pour découvrir les récifs coralliens, l’excursion Bateau & snorkeling est une autre possibilité."
+        ]
+      ],
+      [
+        "Que prendre à bord ?",
+        [
+          "Prévoyez un maillot de bain, une serviette, un chapeau, de la crème solaire et une pochette étanche pour vos affaires. Si vous êtes sujet au mal de mer, parlez-en à votre médecin ou à votre pharmacien avant le départ. Avant de confirmer, demandez-nous le déroulement de la journée, les arrêts prévus et les prestations incluses, comme le repas ou le matériel de snorkeling."
+        ]
+      ]
+    ],
+    "faq": [
+      [
+        "Est-ce garanti de voir des dauphins à Dolphin House ?",
+        "Non. Les dauphins sont sauvages et leur observation n’est pas garantie."
+      ],
+      [
+        "Quel pack comprend Dolphin House ?",
+        "Le Pack Mer Rouge réunit Giftun & Orange Bay, Dolphin House et Paradise Island, en trois journées d’excursion."
+      ]
+    ]
+  },
+  {
+    "slug": "louxor-depuis-hurghada",
+    "lang": "fr",
+    "image": "luxor",
+    "trip": "luxor",
+    "label": "Louxor depuis Hurghada",
+    "title": "Excursion Louxor depuis Hurghada en une journée | {{brand}}",
+    "desc": "Visitez Louxor depuis Hurghada lors d’une excursion en autocar : prix indicatif, sites à connaître et conseils pratiques pour préparer cette journée complète.",
+    "h1": "Louxor depuis Hurghada : préparer une excursion d’une journée",
+    "lead": "Voyagez au cœur de l’Égypte ancienne et découvrez les temples et trésors de Louxor lors d’une excursion en autocar. Prévoyez une journée complète pour cette découverte culturelle.",
+    "table": [
+      "luxor"
+    ],
+    "packs": [
+      "pack_disco"
+    ],
+    "sections": [
+      [
+        "Les grands sites de Louxor",
+        [
+          "Louxor se trouve sur les rives du Nil, à l’emplacement de l’ancienne Thèbes. Sur la rive orientale, le temple de Karnak et le temple de Louxor figurent parmi les monuments les plus connus. Sur la rive occidentale se trouvent la Vallée des Rois et le temple d’Hatchepsout.",
+          "Le programme dépend de l’excursion proposée à la date choisie. Demandez-nous la liste exacte des visites, la présence et la langue d’un guide, ainsi que l’inclusion des billets d’entrée et du repas. Nous vous communiquons le détail des prestations avant confirmation."
+        ]
+      ],
+      [
+        "Tenir compte du trajet",
+        [
+          "Louxor est éloignée de la côte de la mer Rouge : le transport occupe une bonne partie de la journée. Avant de réserver, demandez l’heure approximative du départ et du retour, surtout si vous voyagez avec de jeunes enfants ou des personnes âgées. Évitez de placer cette excursion le jour de votre vol.",
+          "Pour récupérer, vous pouvez prévoir une journée libre à l’hôtel le lendemain ou alterner Louxor avec une sortie plus calme en bord de mer."
+        ]
+      ],
+      [
+        "Préparer la visite des temples",
+        [
+          "Portez des chaussures confortables pour marcher et des vêtements légers qui couvrent les épaules et les genoux. Une bouteille d’eau, un chapeau et des lunettes de soleil seront utiles. Demandez-nous quels documents d’identité apporter. Lors de la confirmation, nous vous communiquons l’heure et le point de rendez-vous à votre hôtel."
+        ]
+      ]
+    ],
+    "faq": [
+      [
+        "Peut-on visiter Louxor et faire d’autres excursions avec un pack ?",
+        "Oui. Le Pack Découverte associe Louxor, Giftun & Orange Bay et le safari en quad. Chaque excursion occupe une journée distincte, et nous répartissons les dates avec vous pendant votre séjour."
+      ],
+      [
+        "Comment annuler l’excursion à Louxor ?",
+        "L’annulation est gratuite jusqu’à 24 h avant l’excursion via WhatsApp."
+      ]
+    ]
+  },
+  {
+    "slug": "excursies-hurghada",
+    "lang": "nl",
+    "image": "hero",
+    "label": "Excursies in Hurghada",
+    "title": "Excursies Hurghada: zee, woestijn en Luxor | {{brand}}",
+    "desc": "Ontdek de beste keuze voor je excursie in Hurghada: snorkelen, eilanden, quadsafari of Luxor. Bekijk indicatieve prijzen en boek via WhatsApp zonder vooruitbetaling.",
+    "h1": "Excursies in Hurghada: kies je dag op zee, in de woestijn of in Luxor",
+    "lead": "Of je nu vanuit Nederland of België naar Hurghada vertrekt, je kunt je uitstapjes al voor je vakantie voorbereiden. Kies tussen de Rode Zee, de Egyptische woestijn en de tempels van Luxor.",
+    "table": "all",
+    "sections": [
+      [
+        "Welke excursie past bij jou?",
+        [
+          "Houd je van stranden en rust? Paradise Island staat voor wit zand en turquoise water. Bij Giftun & Orange Bay breng je een dag door met zwemmen en ontspannen. Wil je de onderwaterwereld bekijken, kies dan Boottocht & snorkelen. Dolphin House vaart naar Shaab El Erg, waar mogelijk wilde dolfijnen te zien zijn. Een waarneming is niet gegarandeerd.",
+          "Zoek je meer actie, dan kun je met een quad de woestijn verkennen of een introductieduik doen onder begeleiding van een instructeur. Voor Egyptische geschiedenis is er de dagtrip per bus naar Luxor. Houd voor die laatste een volledige dag vrij."
+        ]
+      ],
+      [
+        "Losse excursies of een pakket",
+        [
+          "Elk pakket combineert drie dagexcursies en is ongeveer 10 % voordeliger dan dezelfde excursies apart. We verdelen de data samen met je over je verblijf. Pakketten bevatten alleen excursies: je vlucht, hotel en luchthaventransfers zijn niet inbegrepen.",
+          "De prijzen zijn indicatief, per volwassene en in euro. Ze variëren afhankelijk van het seizoen en het aantal deelnemers. Bij Giftun is de toegang tot het natuurreservaat (ongeveer € 5 per persoon, contant) meestal niet inbegrepen. Je betaalt ter plaatse rechtstreeks aan het lokale reisbureau."
+        ]
+      ],
+      [
+        "Met kinderen op stap",
+        [
+          "Veel excursies zijn geschikt voor gezinnen. Stuur ons via WhatsApp de leeftijden van je kinderen, want leeftijdsgrenzen en kindertarieven verschillen per activiteit, vooral bij duiken en quadrijden."
+        ]
+      ]
+    ],
+    "faq": [
+      [
+        "Hoe werkt het ophalen bij het hotel?",
+        "Geef ons via WhatsApp de naam van je hotel door. Bij de bevestiging laten we je weten hoe laat en waar je wordt opgehaald. Verblijf je buiten Hurghada? Vraag ons dan of er een transfer mogelijk is."
+      ],
+      [
+        "Kan ik mijn boeking annuleren?",
+        "Ja, je kunt tot 24 uur voor de excursie gratis annuleren via WhatsApp."
+      ]
+    ]
+  },
+  {
+    "slug": "snorkelen-hurghada",
+    "lang": "nl",
+    "image": "snorkel",
+    "trip": "snorkel",
+    "label": "Snorkelen in Hurghada",
+    "title": "Snorkelen in Hurghada: boottocht op de Rode Zee | {{brand}}",
+    "desc": "Snorkelen in Hurghada: prijsindicatie, praktische tips voor beginners en het verschil tussen snorkelen en duiken. Vraag beschikbaarheid via WhatsApp, zonder vooruitbetaling.",
+    "h1": "Snorkelen in Hurghada: ontdek de onderwaterwereld van de Rode Zee",
+    "lead": "Ontdek de koraalriffen en kleurrijke vissen van de Rode Zee tijdens een ontspannen dag op het water. Deze tips helpen je om je eerste snorkeldag goed voor te bereiden.",
+    "table": [
+      "snorkel",
+      "diving"
+    ],
+    "packs": [
+      "pack_family",
+      "pack_adventure"
+    ],
+    "sections": [
+      [
+        "Snorkelen of duiken?",
+        [
+          "Bij snorkelen drijf je aan het wateroppervlak en kijk je door een masker naar beneden. Je ademt via een snorkel, die boven water blijft. Een boottocht met snorkeling is daarom een toegankelijke manier om de koraalriffen te bekijken.",
+          "Wil je onder het oppervlak zwemmen, dan is er een aparte introductieduik onder begeleiding van een instructeur. Vraag vooraf naar de leeftijdsgrenzen en gezondheidsvoorwaarden voor duiken."
+        ]
+      ],
+      [
+        "Tips als je voor het eerst snorkelt",
+        [
+          "Zeg tegen de begeleiding dat je nog weinig ervaring hebt en vertel hoe goed je kunt zwemmen. Controleer voordat je het water ingaat of je masker prettig aansluit. Begin rustig, adem normaal en blijf in de buurt van de boot of de groep.",
+          "Vraag of er een zwemvest beschikbaar is als je je daarmee zekerder voelt. Reis je met kinderen, stuur ons dan hun leeftijden zodat we de voorwaarden en kindertarieven kunnen nakijken."
+        ]
+      ],
+      [
+        "Wat neem je mee en hoe bescherm je het koraal?",
+        [
+          "Neem zwemkleding, een handdoek, een hoed, zonnebrand en een waterdicht tasje voor je telefoon mee. Een shirt met lange mouwen beschermt je rug tegen de zon terwijl je drijft. Vraag ons vooraf of snorkelmateriaal en een maaltijd bij de excursie zijn inbegrepen.",
+          "Raak het koraal niet aan en ga er niet op staan. Laat vissen met rust en voer ze niet. Als je gevoelig bent voor zeeziekte, vraag dan voor vertrek advies aan je arts of apotheker."
+        ]
+      ]
+    ],
+    "faq": [
+      [
+        "Zit snorkelen ook in een pakket?",
+        "Ja. Boottocht & snorkelen maakt deel uit van het Gezinspakket en het Avonturenpakket."
+      ],
+      [
+        "Moet ik vooraf betalen?",
+        "Nee. Je betaalt ter plaatse rechtstreeks aan het lokale reisbureau. We bevestigen de definitieve prijs via WhatsApp vóór je excursie."
+      ]
+    ]
+  }
+]
