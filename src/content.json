@@ -1,0 +1,603 @@
+{
+  "strings": {
+    "meta_title": [
+      "Excursions à Hurghada en français | {{brand}}",
+      "Excursies in Hurghada in het Nederlands | {{brand}}",
+      "Day trips in Hurghada | {{brand}}"
+    ],
+    "meta_desc": [
+      "Découvrez Hurghada et la mer Rouge : snorkeling, Paradise Island, Orange Bay, safari en quad et Louxor. Réservez facilement sur WhatsApp en français ou en néerlandais, sans paiement à l’avance.",
+      "Ontdek Hurghada en de Rode Zee: snorkelen, Paradise Island, Orange Bay, een quadsafari en Luxor. Boek eenvoudig via WhatsApp in het Nederlands of Frans, zonder vooruitbetaling.",
+      "Discover Hurghada and the Red Sea: snorkeling, Paradise Island, Orange Bay, quad safari and Luxor. Book easily on WhatsApp in French, Dutch or English, with no payment in advance."
+    ],
+    "skip": [
+      "Aller au contenu",
+      "Ga naar de inhoud",
+      "Skip to content"
+    ],
+    "brand_sub": [
+      "Excursions · Mer Rouge",
+      "Excursies · Rode Zee",
+      "Day trips · Red Sea"
+    ],
+    "nav_label": [
+      "Navigation principale",
+      "Hoofdnavigatie",
+      "Main navigation"
+    ],
+    "lang_label": [
+      "Choisir la langue",
+      "Kies een taal",
+      "Choose a language"
+    ],
+    "nav_trips": [
+      "Excursions",
+      "Excursies",
+      "Excursions"
+    ],
+    "nav_how": [
+      "Comment ça marche",
+      "Hoe het werkt",
+      "How it works"
+    ],
+    "nav_why": [
+      "Pourquoi nous",
+      "Waarom wij",
+      "Why us"
+    ],
+    "nav_faq": [
+      "FAQ",
+      "Veelgestelde vragen",
+      "FAQ"
+    ],
+    "hero_kicker": [
+      "Hurghada, Égypte · Mer Rouge",
+      "Hurghada, Egypte · Rode Zee",
+      "Hurghada, Egypt · Red Sea"
+    ],
+    "hero_title": [
+      "La mer Rouge,<br><em>tout simplement.</em>",
+      "De Rode Zee,<br><em>heerlijk eenvoudig.</em>",
+      "The Red Sea,<br><em>made simple.</em>"
+    ],
+    "hero_text": [
+      "Des excursions faciles et fiables à Hurghada, avec un contact francophone ou néerlandophone. Choisissez votre journée idéale, nous coordonnons le reste.",
+      "Eenvoudige en betrouwbare excursies in Hurghada, met een Nederlandstalig of Franstalig aanspreekpunt. Kies jouw ideale dag, wij regelen de rest.",
+      "Easy, trusted excursions in Hurghada, with a French- or Dutch-speaking contact. Choose your perfect day out and we’ll coordinate the rest."
+    ],
+    "hero_cta": [
+      "Découvrir les excursions",
+      "Ontdek de excursies",
+      "Explore excursions"
+    ],
+    "hero_chat": [
+      "Nous écrire",
+      "Stuur ons een bericht",
+      "Chat with us"
+    ],
+    "hero_badge": [
+      "Aucun paiement<br>à l’avance",
+      "Geen<br>vooruitbetaling",
+      "No payment<br>in advance"
+    ],
+    "hero_caption": [
+      "Entre le désert et la mer",
+      "Tussen woestijn en zee",
+      "Between desert and sea"
+    ],
+    "hero_alt": [
+      "Vue au-dessus et au-dessous de la surface de la mer Rouge",
+      "Uitzicht boven en onder het wateroppervlak van de Rode Zee",
+      "View above and below the surface of the Red Sea"
+    ],
+    "strip1": [
+      "Contact en français et en néerlandais",
+      "Contact in het Nederlands en Frans",
+      "French- and Dutch-speaking contact"
+    ],
+    "strip2": [
+      "Prise en charge à l’hôtel",
+      "Ophalen bij je hotel",
+      "Hotel pickup"
+    ],
+    "strip3": [
+      "Paiement sur place",
+      "Betalen ter plaatse",
+      "Pay on site"
+    ],
+    "strip4": [
+      "Annulation gratuite jusqu’à 24 h avant",
+      "Gratis annuleren tot 24 uur vooraf",
+      "Free cancellation up to 24h before"
+    ],
+    "trips_kicker": [
+      "01 — Les excursions",
+      "01 — De excursies",
+      "01 — The excursions"
+    ],
+    "trips_title": [
+      "Une journée.<br><em>Mille souvenirs.</em>",
+      "Eén dag.<br><em>Duizend herinneringen.</em>",
+      "One day.<br><em>A thousand memories.</em>"
+    ],
+    "trips_intro": [
+      "Des lagons turquoise aux dunes dorées, trouvez l’escapade qui vous ressemble. Toutes nos excursions partent de Hurghada.",
+      "Van turquoise lagunes tot gouden duinen: vind de uitstap die bij je past. Al onze excursies vertrekken vanuit Hurghada.",
+      "From turquoise lagoons to golden dunes, find the escape that feels like you. All our excursions depart from Hurghada."
+    ],
+    "filter_label": [
+      "Filtrer les excursions",
+      "Filter excursies",
+      "Filter excursions"
+    ],
+    "f_all": [
+      "Toutes",
+      "Alle",
+      "All trips"
+    ],
+    "f_sea": [
+      "Mer & îles",
+      "Zee & eilanden",
+      "Sea & islands"
+    ],
+    "f_land": [
+      "Désert & culture",
+      "Woestijn & cultuur",
+      "Desert & culture"
+    ],
+    "from": [
+      "À partir de",
+      "Vanaf",
+      "From"
+    ],
+    "adult": [
+      "/ adulte",
+      "/ volwassene",
+      "/ adult"
+    ],
+    "book": [
+      "Réserver sur WhatsApp",
+      "Boeken via WhatsApp",
+      "Book on WhatsApp"
+    ],
+    "cat_sea": [
+      "En mer",
+      "Op zee",
+      "At sea"
+    ],
+    "cat_island": [
+      "Journée insulaire",
+      "Eilanddag",
+      "Island day"
+    ],
+    "cat_desert": [
+      "Aventure dans le désert",
+      "Woestijnavontuur",
+      "Desert adventure"
+    ],
+    "cat_div": [
+      "Sous la surface",
+      "Onder water",
+      "Under the surface"
+    ],
+    "cat_culture": [
+      "Histoire & culture",
+      "Geschiedenis & cultuur",
+      "History & culture"
+    ],
+    "snorkel_t": [
+      "Bateau & snorkeling",
+      "Boottocht & snorkelen",
+      "Snorkeling boat trip"
+    ],
+    "snorkel_d": [
+      "Partez à la rencontre des récifs coralliens et des poissons colorés de la mer Rouge, au rythme d’une journée en bateau.",
+      "Ontdek de koraalriffen en kleurrijke vissen van de Rode Zee tijdens een ontspannen dag op het water.",
+      "Discover the Red Sea’s coral reefs and colourful fish during a relaxed day out on the water."
+    ],
+    "paradise_t": [
+      "Paradise Island",
+      "Paradise Island",
+      "Paradise Island"
+    ],
+    "paradise_d": [
+      "Sable blanc, eau turquoise et temps suspendu : offrez-vous une parenthèse de douceur sur une île de la mer Rouge.",
+      "Wit zand, turquoise water en alle tijd van de wereld: geniet van een rustige dag op een eiland in de Rode Zee.",
+      "White sand, turquoise water and time to slow down: enjoy a peaceful escape on an island in the Red Sea."
+    ],
+    "giftun_t": [
+      "Giftun & Orange Bay",
+      "Giftun & Orange Bay",
+      "Giftun & Orange Bay"
+    ],
+    "giftun_d": [
+      "Rejoignez les eaux cristallines des îles Giftun et le décor ensoleillé d’Orange Bay pour une journée entre baignade et détente.",
+      "Ga naar het kristalheldere water van de Giftun-eilanden en het zonnige Orange Bay voor een dag zwemmen en ontspannen.",
+      "Head to the crystal-clear waters of the Giftun Islands and sunny Orange Bay for a day of swimming and relaxation."
+    ],
+    "quad_t": [
+      "Safari en quad",
+      "Quadsafari",
+      "Quad safari"
+    ],
+    "quad_d": [
+      "Quittez la côte pour les grands espaces. Prenez le guidon et explorez les paysages dorés du désert égyptien.",
+      "Verlaat de kust en trek de woestijn in. Stap op een quad en ontdek de gouden landschappen van de Egyptische woestijn.",
+      "Leave the coast behind for wide open spaces. Take a quad bike and explore the golden landscapes of the Egyptian desert."
+    ],
+    "dolphin_t": [
+      "Dolphin House",
+      "Dolphin House",
+      "Dolphin House"
+    ],
+    "dolphin_d": [
+      "Naviguez vers Shaab El Erg, connu pour la présence de dauphins sauvages, et profitez de la beauté de la mer Rouge.",
+      "Vaar naar Shaab El Erg, bekend om zijn wilde dolfijnen, en geniet van de schoonheid van de Rode Zee.",
+      "Cruise to Shaab El Erg, known for its wild dolphins, and enjoy the beauty of the Red Sea."
+    ],
+    "diving_t": [
+      "Baptême de plongée",
+      "Introductieduik",
+      "Introductory scuba dive"
+    ],
+    "diving_d": [
+      "Votre première respiration sous l’eau : découvrez la plongée sous-marine avec l’accompagnement d’un instructeur.",
+      "Je eerste ademhaling onder water: ontdek duiken onder begeleiding van een instructeur.",
+      "Take your first breath underwater and discover scuba diving with guidance from an instructor."
+    ],
+    "luxor_t": [
+      "Louxor en une journée",
+      "Dagetrip naar Luxor",
+      "Luxor day trip"
+    ],
+    "luxor_d": [
+      "Voyagez au cœur de l’Égypte ancienne et découvrez les temples et trésors de Louxor lors d’une excursion en autocar.",
+      "Reis naar het hart van het oude Egypte en ontdek de tempels en schatten van Luxor tijdens een dagtour per bus.",
+      "Travel into the heart of ancient Egypt and discover the temples and treasures of Luxor on a coach excursion."
+    ],
+    "note_snorkel": [
+      "Sortie en mer",
+      "Op het water",
+      "Boat excursion"
+    ],
+    "note_paradise": [
+      "Plage & détente",
+      "Strand & ontspanning",
+      "Beach & relaxation"
+    ],
+    "note_giftun": [
+      "Droits de la réserve en supplément",
+      "Natuurreservaat mogelijk extra",
+      "Marine reserve fee may be extra"
+    ],
+    "note_quad": [
+      "Désert",
+      "Woestijn",
+      "Desert"
+    ],
+    "note_dolphin": [
+      "Observation non garantie",
+      "Waarneming niet gegarandeerd",
+      "Sightings not guaranteed"
+    ],
+    "note_diving": [
+      "Pour débutants",
+      "Voor beginners",
+      "For beginners"
+    ],
+    "note_luxor": [
+      "Journée complète",
+      "Hele dag",
+      "Full day"
+    ],
+    "custom_kicker": [
+      "Envie d’une excursion sur mesure ?",
+      "Op zoek naar persoonlijk advies?",
+      "Not sure which trip to choose?"
+    ],
+    "custom_title": [
+      "Trouvons ensemble<br><em>votre journée parfaite.</em>",
+      "Laten we samen<br><em>jouw perfecte dag vinden.</em>",
+      "Let’s find<br><em>your perfect day together.</em>"
+    ],
+    "custom_text": [
+      "En couple, en famille ou entre amis : dites-nous ce qui vous ferait plaisir.",
+      "Als koppel, met je gezin of met vrienden: vertel ons waar je zin in hebt.",
+      "As a couple, with family or with friends: tell us what you feel like doing."
+    ],
+    "custom_cta": [
+      "Demander conseil",
+      "Vraag om advies",
+      "Ask for advice"
+    ],
+    "price_note": [
+      "Les prix sont indicatifs, exprimés par adulte en euros, et confirmés sur WhatsApp. Ils varient selon la saison et le nombre de participants. Le détail des prestations incluses et des éventuels frais supplémentaires vous est communiqué avant confirmation.",
+      "De prijzen zijn indicatief, per volwassene en in euro, en worden bevestigd via WhatsApp. Ze variëren afhankelijk van het seizoen en het aantal deelnemers. Voor de bevestiging laten we je weten wat inbegrepen is en welke eventuele extra kosten gelden.",
+      "Prices are indicative, per adult and in euros, and are confirmed on WhatsApp. They vary with the season and number of participants. We’ll tell you what’s included and about any extra fees before you confirm."
+    ],
+    "giftun_fee": [
+      "À Giftun, les droits d’accès à la réserve (environ 5 € par personne, en espèces) ne sont généralement pas inclus.",
+      "Bij Giftun is de toegang tot het natuurreservaat (ongeveer € 5 per persoon, contant) meestal niet inbegrepen.",
+      "At Giftun, the marine reserve fee (around €5 per person, in cash) is usually not included."
+    ],
+    "how_kicker": [
+      "02 — C’est tout simple",
+      "02 — Zo eenvoudig is het",
+      "02 — It’s that simple"
+    ],
+    "how_title": [
+      "Trois étapes.<br><em>Et place à l’évasion.</em>",
+      "Drie stappen.<br><em>En je bent er even uit.</em>",
+      "Three steps.<br><em>Then you’re away.</em>"
+    ],
+    "step1_t": [
+      "Choisissez votre excursion",
+      "Kies je excursie",
+      "Choose your trip"
+    ],
+    "step1_d": [
+      "Parcourez notre sélection et trouvez l’activité qui correspond à vos envies et à votre séjour.",
+      "Bekijk onze selectie en kies de activiteit die past bij jouw wensen en je verblijf.",
+      "Browse our selection and find the activity that suits your wishes and your stay."
+    ],
+    "step2_t": [
+      "Écrivez-nous sur WhatsApp",
+      "Stuur ons een WhatsApp",
+      "Message us on WhatsApp"
+    ],
+    "step2_d": [
+      "Indiquez la date souhaitée, votre hôtel et le nombre de personnes. Nous confirmons les disponibilités et le prix final.",
+      "Geef ons de gewenste datum, je hotel en het aantal personen door. Wij bevestigen de beschikbaarheid en de definitieve prijs.",
+      "Tell us your preferred date, hotel and group size. We’ll confirm availability and the final price."
+    ],
+    "step3_t": [
+      "On passe vous chercher",
+      "We halen je op",
+      "Get picked up at your hotel"
+    ],
+    "step3_d": [
+      "Votre transfert vous attend à l’hôtel. Vous payez sur place directement à l’agence locale. Profitez de votre journée !",
+      "Je wordt opgehaald bij je hotel. Je betaalt ter plaatse rechtstreeks aan het lokale reisbureau. Geniet van je dag!",
+      "Your transfer picks you up at your hotel. You pay the local agency directly on site. Enjoy your day!"
+    ],
+    "operator": [
+      "Les excursions sont organisées et réalisées par des agences locales agréées à Hurghada. {{brand}} est un service de mise en relation et de coordination, et non une agence de voyages. Aucun paiement n’est effectué sur ce site.",
+      "De excursies worden georganiseerd en uitgevoerd door erkende lokale reisbureaus in Hurghada. {{brand}} brengt reizigers en lokale aanbieders samen en coördineert de afspraken; {{brand}} is zelf geen reisbureau. Op deze website kun je niet betalen.",
+      "Trips are organised and operated by licensed local agencies in Hurghada. {{brand}} is a coordination service that connects travellers with these agencies; it is not a travel agency. No payments are taken on this website."
+    ],
+    "why_kicker": [
+      "03 — Pourquoi choisir {{brand}}",
+      "03 — Waarom {{brand}}",
+      "03 — Why choose {{brand}}"
+    ],
+    "why_title": [
+      "Voyagez l’esprit<br><em>léger.</em>",
+      "Ga zorgeloos<br><em>op ontdekking.</em>",
+      "Travel with<br><em>peace of mind.</em>"
+    ],
+    "why_intro": [
+      "Un seul contact, avant, pendant et après votre excursion. Des échanges clairs, dans votre langue.",
+      "Eén aanspreekpunt, vóór, tijdens en na je excursie. Duidelijke communicatie, in jouw taal.",
+      "One point of contact before, during and after your excursion. Clear communication, in your language."
+    ],
+    "why1_t": [
+      "Votre langue, du début à la fin",
+      "Jouw taal, van begin tot eind",
+      "Your language, from start to finish"
+    ],
+    "why1_d": [
+      "Échangez en français ou en néerlandais avant et pendant votre excursion.",
+      "Neem voor en tijdens je excursie contact op in het Nederlands of Frans.",
+      "Get in touch in French or Dutch before and during your trip."
+    ],
+    "why2_t": [
+      "Quelqu’un sur place à Hurghada",
+      "Iemand ter plaatse in Hurghada",
+      "Someone on the ground in Hurghada"
+    ],
+    "why2_d": [
+      "Une personne locale vous accompagne et fait le lien avec l’agence pendant votre séjour.",
+      "Een lokale contactpersoon helpt je en onderhoudt het contact met het reisbureau tijdens je verblijf.",
+      "A local person supports you and liaises with the agency during your stay."
+    ],
+    "why3_t": [
+      "Rien à payer à l’avance",
+      "Niets vooraf betalen",
+      "Nothing to pay in advance"
+    ],
+    "why3_d": [
+      "Réservez sans acompte et réglez votre excursion sur place, auprès de l’agence locale.",
+      "Boek zonder aanbetaling en betaal je excursie ter plaatse aan het lokale reisbureau.",
+      "Book without a deposit and pay for your excursion on site to the local agency."
+    ],
+    "why_alt": [
+      "Parasol sur une plage de sable blanc face à la mer",
+      "Parasol op een wit zandstrand aan zee",
+      "Beach umbrella on a white sandy beach facing the sea"
+    ],
+    "why_stamp": [
+      "Le temps de ralentir",
+      "Even vertragen",
+      "Time to slow down"
+    ],
+    "faq_kicker": [
+      "04 — Questions fréquentes",
+      "04 — Veelgestelde vragen",
+      "04 — Frequently asked questions"
+    ],
+    "faq_title": [
+      "Vous vous posez<br><em>des questions ?</em>",
+      "Heb je nog<br><em>vragen?</em>",
+      "Have any<br><em>questions?</em>"
+    ],
+    "faq_text": [
+      "Vous ne trouvez pas la réponse ? Écrivez-nous, nous serons ravis de vous aider.",
+      "Kun je het antwoord niet vinden? Stuur ons een bericht, we helpen je graag.",
+      "Can’t find your answer? Send us a message and we’ll be happy to help."
+    ],
+    "q1": [
+      "Comment se passe la prise en charge à l’hôtel ?",
+      "Hoe werkt het ophalen bij het hotel?",
+      "How does hotel pickup work?"
+    ],
+    "a1": [
+      "Indiquez-nous le nom de votre hôtel sur WhatsApp. Lors de la confirmation, nous vous communiquons l’heure et le point de rendez-vous. Si votre hôtel se trouve en dehors de Hurghada, vérifiez avec nous la disponibilité du transfert.",
+      "Geef ons via WhatsApp de naam van je hotel door. Bij de bevestiging laten we je weten hoe laat en waar je wordt opgehaald. Verblijf je buiten Hurghada? Vraag ons dan of er een transfer mogelijk is.",
+      "Send us your hotel name on WhatsApp. When confirming, we’ll give you the pickup time and meeting point. If you’re staying outside Hurghada, check with us whether pickup is available."
+    ],
+    "q2": [
+      "Quand et comment payer ?",
+      "Wanneer en hoe betaal ik?",
+      "When and how do I pay?"
+    ],
+    "a2": [
+      "Aucun paiement à l’avance : vous payez sur place directement à l’agence locale. Nous confirmons le prix final sur WhatsApp avant votre excursion. Ce site ne propose aucun paiement en ligne.",
+      "Je hoeft niets vooraf te betalen: je betaalt ter plaatse rechtstreeks aan het lokale reisbureau. We bevestigen de definitieve prijs via WhatsApp vóór je excursie. Op deze website is geen online betaling mogelijk.",
+      "There’s no upfront payment: you pay the local agency directly on site. We confirm the final price on WhatsApp before your trip. This website does not accept online payments."
+    ],
+    "q3": [
+      "Les enfants peuvent-ils participer ?",
+      "Kunnen kinderen meegaan?",
+      "Can children join the excursions?"
+    ],
+    "a3": [
+      "Oui, de nombreuses excursions conviennent aux familles. Les limites d’âge et les tarifs enfants varient selon l’activité, notamment pour la plongée et le quad. Envoyez-nous l’âge de vos enfants sur WhatsApp.",
+      "Ja, veel excursies zijn geschikt voor gezinnen. Leeftijdsgrenzen en kindertarieven verschillen per activiteit, vooral bij duiken en quadrijden. Stuur ons via WhatsApp de leeftijden van je kinderen.",
+      "Yes, many excursions are suitable for families. Age limits and child prices vary by activity, especially for diving and quad biking. Send us your children’s ages on WhatsApp."
+    ],
+    "q4": [
+      "Puis-je annuler ma réservation ?",
+      "Kan ik mijn boeking annuleren?",
+      "Can I cancel my booking?"
+    ],
+    "a4": [
+      "Annulation gratuite jusqu’à 24 h avant l’excursion via WhatsApp.",
+      "Gratis annuleren tot 24 uur voor de excursie via WhatsApp.",
+      "Free cancellation up to 24 hours before the excursion via WhatsApp."
+    ],
+    "q5": [
+      "Quand ma réservation est-elle confirmée ?",
+      "Wanneer is mijn boeking bevestigd?",
+      "When is my booking confirmed?"
+    ],
+    "a5": [
+      "Votre message WhatsApp est une demande de réservation. L’excursion est réservée dès que nous vous confirmons les disponibilités, le prix et les détails de prise en charge.",
+      "Je WhatsApp-bericht is een boekingsaanvraag. Je excursie is geboekt zodra wij de beschikbaarheid, de prijs en de ophaalgegevens bevestigen.",
+      "Your WhatsApp message is a booking request. Your trip is booked once we confirm availability, the price and the pickup details."
+    ],
+    "cta_kicker": [
+      "Vos vacances commencent ici",
+      "Jouw vakantie begint hier",
+      "Your holiday starts here"
+    ],
+    "cta_title": [
+      "Rendez-vous<br><em>au bord de la mer Rouge.</em>",
+      "Tot ziens<br><em>aan de Rode Zee.</em>",
+      "See you<br><em>by the Red Sea.</em>"
+    ],
+    "cta_text": [
+      "Une question ou une envie d’évasion ? Discutez avec nous en français, en néerlandais ou en anglais.",
+      "Een vraag of zin in een uitstapje? Chat met ons in het Nederlands, Frans of Engels.",
+      "Have a question or feel like an adventure? Chat with us in French, Dutch or English."
+    ],
+    "cta_btn": [
+      "Discuter sur WhatsApp",
+      "Chat via WhatsApp",
+      "Chat on WhatsApp"
+    ],
+    "footer_text": [
+      "Des excursions simples à Hurghada pour profiter pleinement de la mer Rouge.",
+      "Eenvoudige excursies in Hurghada om volop te genieten van de Rode Zee.",
+      "Simple excursions in Hurghada to help you make the most of the Red Sea."
+    ],
+    "footer_nav": [
+      "Explorer",
+      "Ontdekken",
+      "Explore"
+    ],
+    "footer_contact": [
+      "Contact",
+      "Contact",
+      "Contact"
+    ],
+    "footer_loc": [
+      "Coordination depuis la Belgique · Contact local à Hurghada, Égypte",
+      "Coördinatie vanuit België · Lokaal contact in Hurghada, Egypte",
+      "Coordination from Belgium · Local contact in Hurghada, Egypt"
+    ],
+    "footer_photos": [
+      "Photos illustratives : Unsplash et Pexels.",
+      "Illustratieve foto’s: Unsplash en Pexels.",
+      "Illustrative photos: Unsplash and Pexels."
+    ],
+    "footer_privacy": [
+      "Ce site n’utilise aucun cookie publicitaire ni outil de suivi. Lorsque vous ouvrez WhatsApp, vous utilisez le service de WhatsApp.",
+      "Deze website gebruikt geen advertentiecookies of trackingtools. Wanneer je WhatsApp opent, gebruik je de dienst van WhatsApp.",
+      "This website uses no advertising cookies or tracking tools. When you open WhatsApp, you use WhatsApp’s service."
+    ],
+    "float_label": [
+      "Contacter {{brand}} sur WhatsApp",
+      "Neem contact op met {{brand}} via WhatsApp",
+      "Contact {{brand}} on WhatsApp"
+    ],
+    "msg_trip": [
+      "Bonjour {{brand}}, je souhaite réserver l’excursion « {trip} » à Hurghada. Pourriez-vous m’indiquer les disponibilités et le prix final ?",
+      "Hallo {{brand}}, ik wil graag de excursie ‘{trip}’ in Hurghada boeken. Kunt u mij de beschikbaarheid en de definitieve prijs laten weten?",
+      "Hello {{brand}}, I would like to book the “{trip}” excursion in Hurghada. Could you tell me about availability and the final price?"
+    ],
+    "msg_general": [
+      "Bonjour {{brand}}, je souhaite avoir des informations sur vos excursions à Hurghada.",
+      "Hallo {{brand}}, ik wil graag informatie over jullie excursies in Hurghada.",
+      "Hello {{brand}}, I would like some information about your excursions in Hurghada."
+    ],
+    "top": [
+      "Retour en haut",
+      "Terug naar boven",
+      "Back to top"
+    ]
+  },
+  "trips": [
+    [
+      "snorkel",
+      25,
+      "sea",
+      "cat_sea"
+    ],
+    [
+      "paradise",
+      35,
+      "sea",
+      "cat_island"
+    ],
+    [
+      "giftun",
+      25,
+      "sea",
+      "cat_island"
+    ],
+    [
+      "quad",
+      25,
+      "land",
+      "cat_desert"
+    ],
+    [
+      "dolphin",
+      25,
+      "sea",
+      "cat_sea"
+    ],
+    [
+      "diving",
+      30,
+      "sea",
+      "cat_div"
+    ],
+    [
+      "luxor",
+      65,
+      "land",
+      "cat_culture"
+    ]
+  ]
+}

@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title data-i="meta_title"></title>
+<meta name="description" data-ic="meta_desc" content="">
+<meta name="robots" content="index, follow">
+<meta name="author" content="{{brand}}">
+<meta name="theme-color" content="#073744">
+<link rel="canonical" href="{{url}}">
+<link rel="alternate" hreflang="fr" href="{{url}}">
+<link rel="alternate" hreflang="nl" href="{{url}}?lang=nl">
+<link rel="alternate" hreflang="en" href="{{url}}?lang=en">
+<link rel="alternate" hreflang="x-default" href="{{url}}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{brand}}">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:locale:alternate" content="nl_BE">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:url" content="{{url}}">
+<meta property="og:title" data-ic="meta_title" content="">
+<meta property="og:description" data-ic="meta_desc" content="">
+<meta property="og:image" content="{{url}}assets/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" data-ic="hero_alt" content="">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" data-ic="meta_title" content="">
+<meta name="twitter:description" data-ic="meta_desc" content="">
+<meta name="twitter:image" content="{{url}}assets/img/og.jpg">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="preload" href="assets/fonts/serif.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="assets/fonts/sans.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" as="image" href="assets/img/hero.webp" imagesrcset="assets/img/hero-sm.webp 800w, assets/img/hero.webp 1800w" imagesizes="(max-width: 800px) 100vw, 55vw" fetchpriority="high">
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">%%SCHEMA%%</script>
+<script src="assets/app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main" data-i="skip"></a>
+<header class="header">
+ <div class="wrap header-in">
+  <a class="brand" href="#top" aria-label="{{brand}}">
+   <span class="logo">%%LOGO%%</span>
+   <span class="brand-name">{{brand}}</span>
+  </a>
+  <nav class="nav" data-ia="nav_label" aria-label="Navigation principale">
+   <a href="#excursions" data-i="nav_trips"></a>
+   <a href="#fonctionnement" data-i="nav_how"></a>
+   <a href="#pourquoi" data-i="nav_why"></a>
+   <a href="#faq" data-i="nav_faq"></a>
+  </nav>
+  <div class="langs" role="group" data-ia="lang_label" aria-label="Choisir la langue">
+   <button type="button" data-lang="fr" lang="fr" aria-label="Français" aria-pressed="true">FR</button>
+   <button type="button" data-lang="nl" lang="nl" aria-label="Nederlands" aria-pressed="false">NL</button>
+   <button type="button" data-lang="en" lang="en" aria-label="English" aria-pressed="false">EN</button>
+  </div>
+ </div>
+</header>
+
+<main id="main">
+<div id="top" class="hero-outer">
+ <section class="hero wrap">
+  <div class="hero-copy">
+   <p class="eyebrow light"><span class="dot"></span><span data-i="hero_kicker"></span></p>
+   <h1 data-i="hero_title"></h1>
+   <p class="hero-text" data-i="hero_text"></p>
+   <div class="hero-actions">
+    <a class="btn coral" href="#excursions"><span data-i="hero_cta"></span><span class="arrow">↓</span></a>
+    <a class="textlink" href="#" data-wa="general" target="_blank" rel="noopener noreferrer">%%WA%%<span data-i="hero_chat"></span></a>
+   </div>
+   <div class="hero-foot"><span>HURGHADA</span><span class="line"></span><span>27°15′ N &nbsp; 33°49′ E</span></div>
+  </div>
+  <div class="hero-media">
+   <img src="assets/img/hero.webp" srcset="assets/img/hero-sm.webp 800w, assets/img/hero.webp 1800w" sizes="(max-width: 800px) 100vw, 55vw" width="1800" height="1350" data-ialt="hero_alt" alt="" fetchpriority="high">
+   <div class="hero-badge">
+    <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3l4.3 12.7L37 20l-12.7 4.3L20 37l-4.3-12.7L3 20l12.7-4.3z" fill="currentColor"/></svg>
+    <span data-i="hero_badge"></span>
+   </div>
+   <div class="hero-caption"><span class="dot"></span><span data-i="hero_caption"></span></div>
+  </div>
+ </section>
+</div>
+
+<div class="strip">
+ <div class="wrap strip-in">
+  <span><i>✦</i><span data-i="strip1"></span></span>
+  <span><i>✦</i><span data-i="strip2"></span></span>
+  <span><i>✦</i><span data-i="strip3"></span></span>
+  <span><i>✦</i><span data-i="strip4"></span></span>
+ </div>
+</div>
+
+<section id="excursions" class="section trips wrap">
+ <div class="section-head">
+  <div>
+   <p class="eyebrow" data-i="trips_kicker"></p>
+   <h2 data-i="trips_title"></h2>
+  </div>
+  <div class="head-side">
+   <p data-i="trips_intro"></p>
+   <div class="filters" role="group" data-ia="filter_label" aria-label="Filtrer les excursions">
+    <button type="button" data-filter="all" aria-pressed="true" data-i="f_all"></button>
+    <button type="button" data-filter="sea" aria-pressed="false" data-i="f_sea"></button>
+    <button type="button" data-filter="land" aria-pressed="false" data-i="f_land"></button>
+   </div>
+  </div>
+ </div>
+ <div class="grid" id="trip-grid">
+ %%CARDS%%
+  <article class="custom">
+   <div class="custom-waves" aria-hidden="true"></div>
+   <div class="custom-copy">
+    <p class="eyebrow" data-i="custom_kicker"></p>
+    <h3 data-i="custom_title"></h3>
+    <p data-i="custom_text"></p>
+    <a class="btn dark" href="#" data-wa="general" target="_blank" rel="noopener noreferrer">%%WA%%<span data-i="custom_cta"></span><span class="arrow">↗</span></a>
+   </div>
+  </article>
+ </div>
+ <p class="price-note"><span aria-hidden="true">✳</span><span><span data-i="price_note"></span> <span data-i="giftun_fee"></span></span></p>
+</section>
+
+<section id="fonctionnement" class="how">
+ <div class="wrap section">
+  <div class="how-head">
+   <div>
+    <p class="eyebrow light" data-i="how_kicker"></p>
+    <h2 data-i="how_title"></h2>
+   </div>
+   <div class="compass" aria-hidden="true">%%LOGO%%</div>
+  </div>
+  <ol class="steps">
+   <li><span class="step-num">01</span><h3 data-i="step1_t"></h3><p data-i="step1_d"></p></li>
+   <li><span class="step-num">02</span><h3 data-i="step2_t"></h3><p data-i="step2_d"></p></li>
+   <li><span class="step-num">03</span><h3 data-i="step3_t"></h3><p data-i="step3_d"></p></li>
+  </ol>
+  <p class="operator"><span class="shield">%%SHIELD%%</span><span data-i="operator"></span></p>
+ </div>
+</section>
+
+<section id="pourquoi" class="section why wrap">
+ <div class="why-visual">
+  <div class="why-photo">%%LOCALIMG%%</div>
+  <div class="why-stamp"><span aria-hidden="true">☀</span><span data-i="why_stamp"></span></div>
+  <p class="why-coordinate">HURGHADA · MER ROUGE</p>
+ </div>
+ <div class="why-copy">
+  <p class="eyebrow" data-i="why_kicker"></p>
+  <h2 data-i="why_title"></h2>
+  <p class="why-intro" data-i="why_intro"></p>
+  <div class="benefits">
+   <div><span class="benefit-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4zM8 9h8M8 12h5"/></svg></span><div><h3 data-i="why1_t"></h3><p data-i="why1_d"></p></div></div>
+   <div><span class="benefit-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 11-8 11S4 16 4 10a8 8 0 1116 0z"/><circle cx="12" cy="10" r="2.5"/></svg></span><div><h3 data-i="why2_t"></h3><p data-i="why2_d"></p></div></div>
+   <div><span class="benefit-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-8 9-8 9s-8-4-8-9V6zM8.5 12l2.5 2.5 4.5-5"/></svg></span><div><h3 data-i="why3_t"></h3><p data-i="why3_d"></p></div></div>
+  </div>
+ </div>
+</section>
+
+<section id="faq" class="faq">
+ <div class="wrap section faq-in">
+  <div>
+   <p class="eyebrow" data-i="faq_kicker"></p>
+   <h2 data-i="faq_title"></h2>
+   <p class="faq-text" data-i="faq_text"></p>
+   <a class="underline" href="#" data-wa="general" target="_blank" rel="noopener noreferrer"><span data-i="cta_btn"></span> ↗</a>
+  </div>
+  <div class="faq-list">
+   <details open><summary><span data-i="q1"></span><i aria-hidden="true"></i></summary><p data-i="a1"></p></details>
+   <details><summary><span data-i="q2"></span><i aria-hidden="true"></i></summary><p data-i="a2"></p></details>
+   <details><summary><span data-i="q3"></span><i aria-hidden="true"></i></summary><p data-i="a3"></p></details>
+   <details><summary><span data-i="q4"></span><i aria-hidden="true"></i></summary><p data-i="a4"></p></details>
+   <details><summary><span data-i="q5"></span><i aria-hidden="true"></i></summary><p data-i="a5"></p></details>
+  </div>
+ </div>
+</section>
+
+<section class="final wrap">
+ <div class="final-in">
+  <div class="sun" aria-hidden="true"></div>
+  <p class="eyebrow" data-i="cta_kicker"></p>
+  <h2 data-i="cta_title"></h2>
+  <p data-i="cta_text"></p>
+  <a class="btn dark" href="#" data-wa="general" target="_blank" rel="noopener noreferrer">%%WA%%<span data-i="cta_btn"></span><span class="arrow">↗</span></a>
+ </div>
+</section>
+</main>
+
+<footer class="footer">
+ <div class="wrap">
+  <div class="footer-top">
+   <div class="footer-brand">
+    <a class="brand" href="#top"><span class="logo">%%LOGO%%</span><span class="brand-name">{{brand}}</span></a>
+    <p data-i="footer_text"></p>
+    <p data-i="footer_loc"></p>
+   </div>
+   <div><h3 data-i="footer_nav"></h3><a href="#excursions" data-i="nav_trips"></a><a href="#fonctionnement" data-i="nav_how"></a><a href="#pourquoi" data-i="nav_why"></a><a href="#faq" data-i="nav_faq"></a></div>
+   <div><h3 data-i="footer_contact"></h3><a href="#" data-wa="general" target="_blank" rel="noopener noreferrer">WhatsApp</a><a href="#" data-wa="general" target="_blank" rel="noopener noreferrer">{{phoneDisplay}}</a><span>Français · Nederlands · English</span></div>
+  </div>
+  <div class="footer-bottom">
+   <p data-i="operator"></p>
+   <p data-i="footer_privacy"></p>
+   <div class="footer-last"><span>© 2027 {{brand}}</span><a href="assets/img/sources.json" data-i="footer_photos"></a><a href="#top"><span data-i="top"></span> ↑</a></div>
+  </div>
+ </div>
+</footer>
+<a class="floating" href="#" data-wa="general" data-ia="float_label" aria-label="" target="_blank" rel="noopener noreferrer">%%WA%%<span>WhatsApp</span></a>
+</body>
+</html>

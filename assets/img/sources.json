@@ -1,0 +1,74 @@
+{
+  "hero": {
+    "width": 1800,
+    "height": 1350,
+    "small": 800,
+    "source": "https://unsplash.com/s/photos/red-sea",
+    "download": "https://images.unsplash.com/photo-1568575621216-ca74d9a8c687?fm=jpg&w=1800&q=85",
+    "bytes": 183986
+  },
+  "snorkel": {
+    "width": 1000,
+    "height": 750,
+    "small": 520,
+    "source": "https://www.pexels.com/photo/36942438/",
+    "download": "https://images.pexels.com/photos/36942438/pexels-photo-36942438.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "bytes": 111686
+  },
+  "paradise": {
+    "width": 1000,
+    "height": 667,
+    "small": 520,
+    "source": "https://unsplash.com/s/photos/tropical-beach",
+    "download": "https://images.unsplash.com/photo-1519046904884-53103b34b206?fm=jpg&w=1800&q=85",
+    "bytes": 72860
+  },
+  "giftun": {
+    "width": 1000,
+    "height": 527,
+    "small": 520,
+    "source": "https://unsplash.com/photos/an-aerial-view-of-a-boat-in-the-water-BkRreopzEXk",
+    "download": "https://images.unsplash.com/photo-1722264219982-15d078d41a93?fm=jpg&w=1800&q=85",
+    "bytes": 93758
+  },
+  "quad": {
+    "width": 1000,
+    "height": 667,
+    "small": 520,
+    "source": "https://unsplash.com/s/photos/desert-safari",
+    "download": "https://images.unsplash.com/photo-1473580044384-7ba9967e16a0?fm=jpg&w=1800&q=85",
+    "bytes": 55172
+  },
+  "dolphin": {
+    "width": 1000,
+    "height": 1500,
+    "small": 520,
+    "source": "https://www.pexels.com/photo/dolphins-on-blue-water-14668163/",
+    "download": "https://images.pexels.com/photos/14668163/pexels-photo-14668163.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "bytes": 138200
+  },
+  "diving": {
+    "width": 1000,
+    "height": 667,
+    "small": 520,
+    "source": "https://unsplash.com/s/photos/scuba-diving",
+    "download": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?fm=jpg&w=1800&q=85",
+    "bytes": 94592
+  },
+  "luxor": {
+    "width": 1000,
+    "height": 666,
+    "small": 520,
+    "source": "https://www.pexels.com/photo/egyptian-temple-in-luxor-18934698/",
+    "download": "https://images.pexels.com/photos/18934698/pexels-photo-18934698.jpeg?auto=compress&cs=tinysrgb&w=1400",
+    "bytes": 119190
+  },
+  "local": {
+    "width": 1000,
+    "height": 667,
+    "small": 520,
+    "source": "https://unsplash.com/s/photos/beach-umbrella",
+    "download": "https://images.unsplash.com/photo-1521170813716-0b3f42fcfb65?fm=jpg&w=1800&q=85",
+    "bytes": 41580
+  }
+}
